@@ -71,9 +71,9 @@ The score is computed per message:
 - We transform any non-ASCII character looking like one to an ASCII character (e.g.  ⍺, ａ, 𝐚 or 𝑎 becomes "a")
 - We add one point for each of the [spamwords](https://github.com/DigitalPulseSoftware/NotaBot/blob/master/module_raid.lua#L745)
 - We add one point if there's at least one of the [spam hints](https://github.com/DigitalPulseSoftware/NotaBot/blob/master/module_raid.lua#L746)
-- We add one point per unique ping
+- We add one point per unique user-targeting ping
 - We double the points for each role/everyone/here ping
-- We double the points for each link (except for discord-owned domains)
+- We double the points if the message contains a link (except for discord-owned domains)
 
 Then the whole window score is computed:
 - A channel switch from the previous message adds one point (per message)
