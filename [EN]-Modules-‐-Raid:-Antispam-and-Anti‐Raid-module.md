@@ -26,14 +26,14 @@ To see the available raid rule list, type `!rulehelp` and follow the helper to u
 
 **Needed settings:**
 - !config raid set LockAlertChannel⁠`#channel-where-we-log-when-a-lock-start-or-ends`
-- !config raid set LockServerVerificationLevel <verificationLevelWhenLocking> in those values:  
+- !config raid set LockServerVerificationLevel `<verificationLevelWhenLocking>` in those values:  
 	*none*     = 0  
 	*low*      = 1  
 	*medium*   = 2  
 	*high*     = 3  
 	*veryHigh* = 4  
-- !config raid set DefaultLockDuration <duration> (default: 600s)
-- !config raid add LockAuthorizedRoles @Role (add a role to the roles allowed to lock and unlock server)
+- !config raid set DefaultLockDuration `<duration>` (default: 600s)
+- !config raid add LockAuthorizedRoles `@Role` (add a role to the roles allowed to lock and unlock server)
 
 **Commands:**
 
@@ -56,10 +56,10 @@ The antispam submodule is used to detect, and mute or ban the user automatically
 - Manage Messages in every channel that should be monitored
 
 **Needed settings:**
-- !config raid add SpamImmunity @Role (add a role to the roles that will never be auto-banned/muted for spam)
-- !config raid set SpamMute <true/false> (default: true, should the bot mute a member exceeding the spam window instead of banning them? (require the mute module))
-- !config raid set SpamTimeThreshold <duration> (For how long should the spam window be open)
-- !config raid set SpamCountThreshold <score> (How much \"spam score\" is allowed in the spam window before the bot bans/mutes the member ?)
+- !config raid add SpamImmunity `@Role` (add a role to the roles that will never be auto-banned/muted for spam)
+- !config raid set SpamMute `<true/false>` (default: true, should the bot mute a member exceeding the spam window instead of banning them? (require the mute module))
+- !config raid set SpamTimeThreshold `<duration>` (For how long should the spam window be open)
+- !config raid set SpamCountThreshold `<score>` (How much \"spam score\" is allowed in the spam window before the bot bans/mutes the member ?)
 - !config raid set AlertChannel `#channel-where-we-log-spams`
 
 **How does the antispam submodule work?**
