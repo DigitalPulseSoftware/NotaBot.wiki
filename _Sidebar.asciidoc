@@ -5,7 +5,7 @@
 [%collapsible]
 ====
 . link:++[EN]-Module-%E2%80%90-Clean-URLs++[Clean URLs]
-. link:++[EN]-Modules-%E2%80%90-Raid:-Antispam-and-Anti%E2%80%90Raid-module++[Raid: Antispam and Anti‐Raid module]
+. link:++[EN]-Modules-‐-Raid:-Antispam-and-Anti‐Raid-module++[Raid: Antispam and Anti‐Raid module]
 ====
 ====
 
