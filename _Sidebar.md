@@ -20,7 +20,7 @@
       <details>
         <summary>Module</summary>
         <ul>
-          <li><a href="[FR]-Module-%E2%80%90-UserInfo">UserInfo</a></li>
+          <li><a href="%5BFR%5D-Module-%E2%80%90-UserInfo">UserInfo</a></li>
         </ul>
       </details>
     </li>
