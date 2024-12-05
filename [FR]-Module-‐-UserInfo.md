@@ -1,4 +1,16 @@
+## Description
+
 Le module `userinfo` affiche des informations sur un membre du serveur ou sur un utilisateur discord.
+
+## Utilisation
+
+La commande s'utilise ainsi:
+
+`userinfo [id]`
+
+Lorsque l'argument `id` n'est pas fournit, l'identifiant du compte qui a executé la commande est utilisé.
+
+## Détails
 
 Les informations affichées pour un membre sont:
 
