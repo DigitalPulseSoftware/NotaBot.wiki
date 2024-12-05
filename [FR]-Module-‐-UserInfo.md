@@ -17,6 +17,7 @@ Les informations affichées pour un membre sont:
 - L'identifiant discord
 - Le nom complet (pseudo)
 - Le surnom (pseudo sur le serveur)
+- L'image de profil
 - Le status de présence
 - La date de création du compte
 - La date à laquelle le compte a rejoint le serveur
