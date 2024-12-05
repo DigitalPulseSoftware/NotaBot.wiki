@@ -8,7 +8,7 @@ La commande s'utilise ainsi:
 
 `<prefix>userinfo [discord_id]`
 
-Lorsque l'argument `id` n'est pas fournit, l'identifiant du compte qui a executé la commande est utilisé.
+Lorsque l'argument `discord_id` n'est pas fournit, l'identifiant du compte qui a executé la commande est utilisé. Il est possible d'utiliser un identifiant ou une mention en paramètre.
 
 ## Détails
 
