@@ -1,4 +1,4 @@
-Le module userinfo affiche des informations sur un membre du serveur ou sur un utilisateur.
+Le module `userinfo` affiche des informations sur un membre du serveur ou sur un utilisateur discord.
 
 Les informations affichées pour un membre sont:
 
