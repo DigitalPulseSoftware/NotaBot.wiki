@@ -6,7 +6,7 @@ Le module `userinfo` affiche des informations sur un membre du serveur ou sur un
 
 La commande s'utilise ainsi:
 
-`userinfo [id]`
+`<prefix>userinfo [discord_id]`
 
 Lorsque l'argument `id` n'est pas fournit, l'identifiant du compte qui a executé la commande est utilisé.
 
